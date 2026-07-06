@@ -4,6 +4,10 @@ A real-time portfolio risk engine built on OTP. It ingests trades, tracks
 per-portfolio cash exposure, volatility, and drawdown, and broadcasts risk
 snapshots and threshold alerts over `Phoenix.PubSub`.
 
+
+https://github.com/user-attachments/assets/3b64e6c2-2890-4e60-a704-0cc567862154
+
+
 ## Features
 
 - **Per-portfolio processes** — each portfolio is an isolated `GenServer`,
